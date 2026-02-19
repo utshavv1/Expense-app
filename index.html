@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Expense Insight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Personal Expense Insight</h1>
+
+<div class="input-section">
+    <input type="text" id="expense-name" placeholder="Expense name">
+    <input type="number" id="expense-amount" placeholder="Amount">
+    
+    <select id="expense-category">
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Study">Study</option>
+        <option value="Entertainment">Entertainment</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <button id="add-expense">Add Expense</button>
+</div>
+
+<hr>
+
+<h2>Expense List</h2>
+<ul id="expense-list"></ul>
+
+<hr>
+
+<h2>Summary</h2>
+<p>Total Spending: Rs <span id="total">0</span></p>
+<p>Highest Spending Category: <span id="highest">None</span></p>
+<p id="insight"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
